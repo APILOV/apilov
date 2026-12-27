@@ -45,7 +45,7 @@
 
 ### 📫 Связаться со мной
 
-[![Telegram](https://img.shields.io/badge/Telegram-APILOV_DEV-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/APILOV_DEV)
+[![Telegram](https://img.shields.io/badge/Написать_мне-@APILOV__DEV-111111?style=for-the-badge&logo=telegram&logoColor=39ff14)](https://t.me/APILOV_DEV)
 
 
 ---
